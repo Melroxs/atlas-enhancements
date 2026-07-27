@@ -1,0 +1,1 @@
+Builds on the foundation snapshot: adds an admin panel, per-claim detail pages (app.claims.$claimId), per-supplement detail pages, and three AI endpoints (executive-summary, interview-summary, supplement-generate).
